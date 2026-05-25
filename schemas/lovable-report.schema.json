@@ -1,0 +1,363 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gmad.local/schemas/lovable-report.schema.json",
+  "title": "GMAD Lovable Sponsor Report",
+  "description": "Relatório final consolidado por patrocinador e trimestre para consumo do Lovable.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "report_id",
+    "sponsor",
+    "period",
+    "summary",
+    "kpis",
+    "channels",
+    "proofs",
+    "monthly_status",
+    "status_legend",
+    "generated_at",
+    "version"
+  ],
+  "properties": {
+    "report_id": {
+      "type": "string"
+    },
+    "sponsor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "slug",
+        "name",
+        "logo_url",
+        "colors",
+        "privacy",
+        "drive_folder_url"
+      ],
+      "properties": {
+        "slug": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "logo_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "colors": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "primary",
+            "secondary"
+          ],
+          "properties": {
+            "primary": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "secondary": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "privacy": {
+          "type": "string"
+        },
+        "drive_folder_url": {
+          "type": "string"
+        }
+      }
+    },
+    "period": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "year",
+        "quarter",
+        "label",
+        "start_date",
+        "end_date"
+      ],
+      "properties": {
+        "year": {
+          "type": "integer"
+        },
+        "quarter": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4
+        },
+        "label": {
+          "type": "string"
+        },
+        "start_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "end_date": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "subtitle",
+        "executive_text",
+        "status"
+      ],
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "subtitle": {
+          "type": "string"
+        },
+        "executive_text": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "complete",
+            "partial",
+            "pending",
+            "not_configured"
+          ]
+        }
+      }
+    },
+    "kpis": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "total_proofs",
+        "total_validated",
+        "channels_count",
+        "completion_percent"
+      ],
+      "properties": {
+        "total_proofs": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "total_validated": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "channels_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "completion_percent": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        }
+      }
+    },
+    "channels": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "channel",
+          "label",
+          "status",
+          "status_label",
+          "total_proofs",
+          "highlights",
+          "missing_items"
+        ],
+        "properties": {
+          "channel": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "complete",
+              "partial",
+              "pending",
+              "not_configured"
+            ]
+          },
+          "status_label": {
+            "type": "string"
+          },
+          "total_proofs": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "highlights": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "missing_items": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "proofs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id_proof",
+          "sponsor_slug",
+          "sponsor_name",
+          "channel",
+          "proof_type",
+          "title",
+          "publication_date",
+          "source_url",
+          "drive_url",
+          "excerpt",
+          "status",
+          "status_label"
+        ],
+        "properties": {
+          "id_proof": {
+            "type": "string"
+          },
+          "sponsor_slug": {
+            "type": "string"
+          },
+          "sponsor_name": {
+            "type": "string"
+          },
+          "channel": {
+            "type": "string"
+          },
+          "proof_type": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "publication_date": {
+            "type": "string"
+          },
+          "source_url": {
+            "type": "string"
+          },
+          "drive_url": {
+            "type": "string"
+          },
+          "excerpt": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "status_label": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "monthly_status": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "month",
+          "label",
+          "status",
+          "status_label",
+          "total_proofs",
+          "expected_proofs"
+        ],
+        "properties": {
+          "month": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 12
+          },
+          "label": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "complete",
+              "partial",
+              "pending",
+              "not_configured"
+            ]
+          },
+          "status_label": {
+            "type": "string"
+          },
+          "total_proofs": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "expected_proofs": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "status_legend": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "status",
+          "label",
+          "description"
+        ],
+        "properties": {
+          "status": {
+            "type": "string",
+            "enum": [
+              "complete",
+              "partial",
+              "pending",
+              "not_configured"
+            ]
+          },
+          "label": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "version": {
+      "type": "string"
+    }
+  }
+}

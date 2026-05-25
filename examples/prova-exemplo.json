@@ -1,0 +1,57 @@
+{
+  "id_proof": "proof-duratex-portal-2026-02-15-001",
+  "sponsor_slug": "duratex",
+  "sponsor_name": "Duratex",
+  "channel": "portal_blog",
+  "proof_type": "article",
+  "title": "Coleção Recanto Duratex 2026: conheça o lançamento para marcenaria e design de interiores",
+  "publication_date": "2026-02-15",
+  "collected_at": "2026-05-12T18:23:23.041Z",
+  "period": {
+    "year": 2026,
+    "quarter": 1,
+    "month": 2,
+    "label": "1º Trimestre de 2026"
+  },
+  "source": {
+    "platform": "Portal Tudo Para Móveis",
+    "original_url": "https://portaltudoparamoveis.com.br/ambientes-home-decor-marcenaria-produtos-tendencias/colecao-recanto-duratex-2026/",
+    "source_id": "portal-duratex-2026-02-15-recanto"
+  },
+  "drive": {
+    "file_id": "mock-duratex-proof-file-id",
+    "file_name": "2026-02-15_duratex_portal-blog_article_colecao-recanto-duratex-2026.html",
+    "file_url": "https://drive.google.com/file/d/mock-duratex-proof-file-id/view",
+    "folder_id": "1IHHvi5k7VnZNuBV3VSwl_4b134oc5zDc",
+    "folder_path": "02 - Provas Organizadas/Duratex/Portal Blog/2026/02 - fevereiro",
+    "mime_type": "text/html"
+  },
+  "validation": {
+    "status": "validated",
+    "confidence": 0.98,
+    "found_terms": [
+      "Duratex",
+      "Coleção Recanto",
+      "MDF Duratex"
+    ],
+    "duplicate_of": null,
+    "validated_by": "mock-system",
+    "notes": "Exemplo mockado para documentar o padrão inicial de provas."
+  },
+  "content": {
+    "excerpt": "Artigo validado no Portal Tudo Para Móveis citando a Duratex e sua Coleção Recanto 2026 como referência para marcenaria e design de interiores.",
+    "html_available": true,
+    "text_available": true,
+    "tags": [
+      "portal",
+      "blog",
+      "mdf",
+      "duratex",
+      "marcenaria"
+    ],
+    "metrics": {
+      "mentions": 3,
+      "mocked": true
+    }
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gmad.local/schemas/proof.schema.json",
+  "title": "GMAD Proof",
+  "description": "Prova normalizada de uso de patrocinador em canais GMAD.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id_proof",
+    "sponsor_slug",
+    "sponsor_name",
+    "channel",
+    "proof_type",
+    "title",
+    "publication_date",
+    "collected_at",
+    "period",
+    "source",
+    "drive",
+    "validation",
+    "content"
+  ],
+  "properties": {
+    "id_proof": {
+      "type": "string",
+      "minLength": 3
+    },
+    "sponsor_slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "sponsor_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "channel": {
+      "type": "string",
+      "enum": [
+        "portal_blog",
+        "instagram",
+        "canva",
+        "clickup",
+        "drive_manual",
+        "other"
+      ]
+    },
+    "proof_type": {
+      "type": "string",
+      "enum": [
+        "article",
+        "post",
+        "story",
+        "design",
+        "task",
+        "file",
+        "screenshot",
+        "report",
+        "other"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "publication_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "collected_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "period": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "year",
+        "quarter",
+        "month"
+      ],
+      "properties": {
+        "year": {
+          "type": "integer",
+          "minimum": 2020
+        },
+        "quarter": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4
+        },
+        "month": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 12
+        },
+        "label": {
+          "type": "string"
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "platform",
+        "original_url"
+      ],
+      "properties": {
+        "platform": {
+          "type": "string"
+        },
+        "original_url": {
+          "type": "string"
+        },
+        "source_id": {
+          "type": "string"
+        }
+      }
+    },
+    "drive": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "file_name",
+        "file_url",
+        "folder_path"
+      ],
+      "properties": {
+        "file_id": {
+          "type": "string"
+        },
+        "file_name": {
+          "type": "string"
+        },
+        "file_url": {
+          "type": "string"
+        },
+        "folder_id": {
+          "type": "string"
+        },
+        "folder_path": {
+          "type": "string"
+        },
+        "mime_type": {
+          "type": "string"
+        }
+      }
+    },
+    "validation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "confidence",
+        "found_terms"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "raw",
+            "normalized",
+            "validated",
+            "duplicate",
+            "rejected"
+          ]
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "found_terms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "duplicate_of": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "validated_by": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "excerpt",
+        "html_available",
+        "text_available",
+        "tags"
+      ],
+      "properties": {
+        "excerpt": {
+          "type": "string"
+        },
+        "html_available": {
+          "type": "boolean"
+        },
+        "text_available": {
+          "type": "boolean"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "metrics": {
+          "type": "object",
+          "additionalProperties": {
+            "type": [
+              "string",
+              "number",
+              "integer",
+              "boolean",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

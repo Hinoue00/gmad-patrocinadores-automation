@@ -1,0 +1,203 @@
+{
+  "report_id": "report-duratex-2026-q1",
+  "sponsor": {
+    "slug": "duratex",
+    "name": "Duratex",
+    "logo_url": null,
+    "colors": {
+      "primary": "#1F7A4D",
+      "secondary": "#D8E8DD"
+    },
+    "privacy": "Pagina individual; nao mostrar outros fornecedores",
+    "drive_folder_url": "https://drive.google.com/drive/folders/1IHHvi5k7VnZNuBV3VSwl_4b134oc5zDc"
+  },
+  "period": {
+    "year": 2026,
+    "quarter": 1,
+    "label": "1o Trimestre de 2026",
+    "start_date": "2026-01-01",
+    "end_date": "2026-03-31"
+  },
+  "summary": {
+    "title": "Relatorio de Comprovacao - Duratex",
+    "subtitle": "1o Trimestre de 2026",
+    "executive_text": "Foram encontradas 5 prova(s) para Duratex no 1o Trimestre de 2026. O Portal Tudo Para Moveis possui 5 evidencia(s) vinculada(s) ao Drive. Canais pendentes: Instagram, Canva, ClickUp.",
+    "status": "partial"
+  },
+  "kpis": {
+    "total_proofs": 5,
+    "total_validated": 5,
+    "channels_count": 4,
+    "completion_percent": 25
+  },
+  "channels": [
+    {
+      "channel": "portal_blog",
+      "label": "Portal Tudo Para Moveis",
+      "status": "complete",
+      "status_label": "Comprovado",
+      "total_proofs": 5,
+      "highlights": [
+        "Colecao Recanto Duratex 2026: lancamento para marcenaria",
+        "MDF Duratex em projetos planejados para ambientes integrados",
+        "Tendencias de marcenaria com padroes Duratex"
+      ],
+      "missing_items": []
+    },
+    {
+      "channel": "instagram",
+      "label": "Instagram",
+      "status": "not_configured",
+      "status_label": "Em haver",
+      "total_proofs": 0,
+      "highlights": [],
+      "missing_items": [
+        "Instagram: em haver para este periodo."
+      ]
+    },
+    {
+      "channel": "canva",
+      "label": "Canva",
+      "status": "not_configured",
+      "status_label": "Em haver",
+      "total_proofs": 0,
+      "highlights": [],
+      "missing_items": [
+        "Canva: em haver para este periodo."
+      ]
+    },
+    {
+      "channel": "clickup",
+      "label": "ClickUp",
+      "status": "not_configured",
+      "status_label": "Em haver",
+      "total_proofs": 0,
+      "highlights": [],
+      "missing_items": [
+        "ClickUp: em haver para este periodo."
+      ]
+    }
+  ],
+  "proofs": [
+    {
+      "id_proof": "proof-duratex-portal-2026-02-15-001",
+      "sponsor_slug": "duratex",
+      "sponsor_name": "Duratex",
+      "channel": "portal_blog",
+      "proof_type": "article",
+      "title": "Colecao Recanto Duratex 2026: lancamento para marcenaria",
+      "publication_date": "2026-02-15",
+      "source_url": "https://drive.google.com/file/d/mock-duratex-proof-file-001/view",
+      "drive_url": "https://drive.google.com/file/d/mock-duratex-proof-file-001/view",
+      "excerpt": "Artigo do Portal Tudo Para Moveis citando Duratex e a Colecao Recanto 2026.",
+      "status": "validated",
+      "status_label": "Comprovado"
+    },
+    {
+      "id_proof": "proof-duratex-portal-2026-02-17-002",
+      "sponsor_slug": "duratex",
+      "sponsor_name": "Duratex",
+      "channel": "portal_blog",
+      "proof_type": "article",
+      "title": "MDF Duratex em projetos planejados para ambientes integrados",
+      "publication_date": "2026-02-17",
+      "source_url": "https://drive.google.com/file/d/mock-duratex-proof-file-002/view",
+      "drive_url": "https://drive.google.com/file/d/mock-duratex-proof-file-002/view",
+      "excerpt": "Conteudo editorial com mencao a Duratex em contexto de moveis planejados.",
+      "status": "validated",
+      "status_label": "Comprovado"
+    },
+    {
+      "id_proof": "proof-duratex-portal-2026-02-20-003",
+      "sponsor_slug": "duratex",
+      "sponsor_name": "Duratex",
+      "channel": "portal_blog",
+      "proof_type": "article",
+      "title": "Tendencias de marcenaria com padroes Duratex",
+      "publication_date": "2026-02-20",
+      "source_url": "https://drive.google.com/file/d/mock-duratex-proof-file-003/view",
+      "drive_url": "https://drive.google.com/file/d/mock-duratex-proof-file-003/view",
+      "excerpt": "Materia do portal com uso de nome da Duratex em pauta de tendencias.",
+      "status": "validated",
+      "status_label": "Comprovado"
+    },
+    {
+      "id_proof": "proof-duratex-portal-2026-02-24-004",
+      "sponsor_slug": "duratex",
+      "sponsor_name": "Duratex",
+      "channel": "portal_blog",
+      "proof_type": "article",
+      "title": "Duratex como referencia em acabamentos para interiores",
+      "publication_date": "2026-02-24",
+      "source_url": "https://drive.google.com/file/d/mock-duratex-proof-file-004/view",
+      "drive_url": "https://drive.google.com/file/d/mock-duratex-proof-file-004/view",
+      "excerpt": "Entrega editorial validada para comprovacao de uso da marca Duratex.",
+      "status": "validated",
+      "status_label": "Comprovado"
+    },
+    {
+      "id_proof": "proof-duratex-portal-2026-02-27-005",
+      "sponsor_slug": "duratex",
+      "sponsor_name": "Duratex",
+      "channel": "portal_blog",
+      "proof_type": "article",
+      "title": "Aplicacoes de MDF Duratex em cozinhas e paineis",
+      "publication_date": "2026-02-27",
+      "source_url": "https://drive.google.com/file/d/mock-duratex-proof-file-005/view",
+      "drive_url": "https://drive.google.com/file/d/mock-duratex-proof-file-005/view",
+      "excerpt": "Artigo com citacao da Duratex associado a aplicacoes de MDF.",
+      "status": "validated",
+      "status_label": "Comprovado"
+    }
+  ],
+  "monthly_status": [
+    {
+      "month": 1,
+      "label": "janeiro",
+      "status": "pending",
+      "status_label": "Em haver",
+      "total_proofs": 0,
+      "expected_proofs": 1
+    },
+    {
+      "month": 2,
+      "label": "fevereiro",
+      "status": "complete",
+      "status_label": "Comprovado",
+      "total_proofs": 5,
+      "expected_proofs": 1
+    },
+    {
+      "month": 3,
+      "label": "marco",
+      "status": "pending",
+      "status_label": "Em haver",
+      "total_proofs": 0,
+      "expected_proofs": 1
+    }
+  ],
+  "status_legend": [
+    {
+      "status": "complete",
+      "label": "Comprovado",
+      "description": "Entrega/prova encontrada e validada para o periodo."
+    },
+    {
+      "status": "partial",
+      "label": "Parcial",
+      "description": "Existe evidencia, mas ainda ha itens pendentes no periodo ou canal."
+    },
+    {
+      "status": "pending",
+      "label": "Em haver",
+      "description": "Item esperado ainda nao foi encontrado ou comprovado."
+    },
+    {
+      "status": "not_configured",
+      "label": "Em haver",
+      "description": "Canal previsto no modelo, mas ainda nao conectado a automacao."
+    }
+  ],
+  "generated_at": "2026-05-22T12:00:00.000Z",
+  "version": "v1"
+}
